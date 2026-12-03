@@ -66,7 +66,7 @@
 |  11 | 2026.11.03(화) | 멘토 특강(온라인) - 개발(바이브 코딩)    | **작성·제출** | [발표자료](https://kakaoimpact.notion.site/03-11-40d6b834ddda80569341d4d843278832) [녹화영상](https://youtu.be/w7Fkqhes19Q?si=Bni3eSa-a8hYW1Ve)  |
 |  12 |   2026.11.12  | 팀 프로젝트 지도 #5               | **작성·제출** |  |
 |  13 |   2026.11.19  | 팀 프로젝트 지도 #6               | **작성·제출** |  |
-|  14 | 2026.11.24(화) | 멘토 특강(온라인) - 커리어           | **작성·제출** | 발표자료](https://kakaoimpact.notion.site/04-12-4146b834ddda803aa3bcedbf436ed94e) [녹화영상](https://youtu.be/_jSqobxfkvo?si=mYYX_dOpuwPGVNvP) |
+|  14 | 2026.11.24(화) | 멘토 특강(온라인) - 커리어           | **작성·제출** | [발표자료](https://kakaoimpact.notion.site/04-12-4146b834ddda803aa3bcedbf436ed94e) [녹화영상](https://youtu.be/_jSqobxfkvo?si=mYYX_dOpuwPGVNvP) |
 |  15 |   2026.12.03  | ***최종 성과 발표회***            |           |  |
 
 ## 성적 산출
